@@ -1,6 +1,6 @@
 use std::ops::{Add, Sub};
 
-#[derive(Default)]
+#[derive(Default, Clone, Copy)]
 pub struct Point {
     pub x: f64,
     pub y: f64,

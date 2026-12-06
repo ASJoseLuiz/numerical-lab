@@ -1,5 +1,6 @@
 use std::ops::{Add, Mul, Sub};
 
+#[derive(Clone, Copy)]
 pub struct Matrix<const M: usize, const N: usize> {
     rows: [[f64; N]; M],
 }
