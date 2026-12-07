@@ -1,3 +1,4 @@
+pub mod data_structures;
 pub mod hermite;
 pub mod matrix;
 pub mod vec_point;
